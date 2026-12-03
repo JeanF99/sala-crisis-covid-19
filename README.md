@@ -1,0 +1,1 @@
+# sala-crisis-covid-19
